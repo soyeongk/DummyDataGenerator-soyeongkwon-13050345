@@ -1,0 +1,65 @@
+[
+  {
+    "order_number": "ORD-20260715-0945-01",
+    "sample_id": "S-001",
+    "customer_name": "신성머티리얼즈",
+    "quantity": 30,
+    "status": "RELEASED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-02",
+    "sample_id": "S-003",
+    "customer_name": "한빛반도체",
+    "quantity": 72,
+    "status": "REJECTED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-03",
+    "sample_id": "S-003",
+    "customer_name": "태양전자소재",
+    "quantity": 54,
+    "status": "REJECTED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-04",
+    "sample_id": "S-002",
+    "customer_name": "블루칩세미콘",
+    "quantity": 36,
+    "status": "RESERVED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-05",
+    "sample_id": "S-001",
+    "customer_name": "은하팹리스",
+    "quantity": 44,
+    "status": "PRODUCING"
+  },
+  {
+    "order_number": "ORD-20260715-0945-06",
+    "sample_id": "S-001",
+    "customer_name": "태양전자소재",
+    "quantity": 28,
+    "status": "RESERVED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-07",
+    "sample_id": "S-001",
+    "customer_name": "은하팹리스",
+    "quantity": 54,
+    "status": "RESERVED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-08",
+    "sample_id": "S-002",
+    "customer_name": "청람팹리스",
+    "quantity": 71,
+    "status": "CONFIRMED"
+  },
+  {
+    "order_number": "ORD-20260715-0945-09",
+    "sample_id": "S-001",
+    "customer_name": "블루칩세미콘",
+    "quantity": 16,
+    "status": "REJECTED"
+  }
+]

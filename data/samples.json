@@ -1,0 +1,37 @@
+[
+  {
+    "sample_id": "S-001",
+    "name": "실리콘 웨이퍼-12인치",
+    "avg_production_time": 0.22,
+    "yield_rate": 0.813,
+    "current_stock": 114
+  },
+  {
+    "sample_id": "S-002",
+    "name": "GaN 에피택셜-4인치",
+    "avg_production_time": 0.79,
+    "yield_rate": 0.906,
+    "current_stock": 456
+  },
+  {
+    "sample_id": "S-003",
+    "name": "실리콘 카바이드 잉곳-8인치",
+    "avg_production_time": 0.27,
+    "yield_rate": 0.847,
+    "current_stock": 15
+  },
+  {
+    "sample_id": "S-004",
+    "name": "사파이어 기판-2인치",
+    "avg_production_time": 0.96,
+    "yield_rate": 0.841,
+    "current_stock": 24
+  },
+  {
+    "sample_id": "S-005",
+    "name": "실리콘 웨이퍼-12인치",
+    "avg_production_time": 0.86,
+    "yield_rate": 0.772,
+    "current_stock": 298
+  }
+]
